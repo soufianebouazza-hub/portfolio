@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets | Mon portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Petite icône du portfolio dans le navigateur. -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <nav aria-label="Navigation principale">
+                <!-- Le bouton ouvre le menu sur tablette et téléphone. -->
+        <div class="nav-mobile">
+            <a class="nav-brand" href="index.html">Mon portfolio</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">
+                <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Menu</span>
+            </button>
+        </div>
+        <ul id="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="projets.html" aria-current="page">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main class="hero inner-page">
+        <div class="overlay" aria-hidden="true"></div>
+        <div class="page-content">
+            <p class="eyebrow">Mes réalisations</p>
+            <h1>Mes projets</h1>
+            <p class="page-intro">Un aperçu de mon travail et des technologies que j'utilise.</p>
+            <article class="portfolio-card project-card">
+                <img class="project-image" src="SuperHero.png" alt="Bureau éclairé en violet, utilisé comme fond du portfolio">
+                <div class="project-description">
+                    <p class="eyebrow">Projet en cours</p>
+                    <h2>Mon portfolio personnel</h2>
+                    <p>Un site avec plusieurs pages, une navigation commune et une mise en page adaptée aux petits écrans.</p>
+                    <ul class="tags" aria-label="Technologies du projet">
+                        <li>HTML</li><li>CSS</li>
+                    </ul>
+                    <a class="button-link" href="index.html">Voir le portfolio</a>
+                </div>
+            </article>
+        </div>
+    </main>
+</body>
+</html>

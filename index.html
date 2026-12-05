@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil | Mon portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Petite icône du portfolio dans le navigateur. -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <!-- Menu commun aux pages du portfolio. -->
+    <nav aria-label="Navigation principale">
+                <!-- Le bouton ouvre le menu sur tablette et téléphone. -->
+        <div class="nav-mobile">
+            <a class="nav-brand" href="index.html">Mon portfolio</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">
+                <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Menu</span>
+            </button>
+        </div>
+        <ul id="nav-links">
+            <li><a href="index.html" aria-current="page">Accueil</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main class="hero">
+        <div class="overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+            <h1>Bienvenue sur mon portfolio</h1>
+            <p>Développeur Full Stack</p>
+            <!-- Les liens ouvrent les autres pages du portfolio. -->
+            <p class="hero-description">Je crée des sites web et je développe mes compétences chaque jour.</p>
+            <div class="hero-actions">
+                <a class="button-link" href="a-propos.html">En savoir plus <span aria-hidden="true">→</span></a>
+                <a class="button-link secondary-link" href="projets.html">Voir mes projets</a>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
