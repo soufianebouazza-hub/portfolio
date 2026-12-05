@@ -208,3 +208,4 @@ Tailles utiles pour vérifier le rendu : **360 px**, **390 px**, **768 px**, **1
 - Personnaliser le parcours dans `a-propos.html`.
 - Ajouter de vrais projets au fur et à mesure dans `projets.html`.
 - Ajouter ici les noms des membres et l’adresse du dépôt lorsque l’équipe est constituée.
+# portfolio
